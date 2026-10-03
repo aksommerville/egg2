@@ -126,6 +126,9 @@ Look into it. Web build is a 328 kB download, should take considerably less than
 - [ ] Web incfg could bear some prettying-up.
 - [ ] Add a fullscreen toggle in the universal menu.
 - [ ] Review all "TODO" in source, there's a ton of them.
+- [ ] font: Inappropriate line breaking after a leading quote. (bellacopia: "Trace a figure-eight around the \"8\" statues.", it broke between quote and 8).
+- [ ] Input.shouldUseTouchInput. Checking maxTouchPoints is not the whole answer because of fucking laptops with touch screens.
+- [ ] Would it be as simple as I think, to add a colorblind testing mode? I'm picturing a fragment shader just at the final transfer. Enable via command line or something.
 
 - [ ] eggsamples: Bring back "Hard Boiled" from a couple Eggs ago. Nice game, and now that we have mouse support, we can do it for real.
 - - egg-202408 is so different from v2, I think a full rewrite would be easier. It's not complicated. The irreplaceable bit is the graphics.
