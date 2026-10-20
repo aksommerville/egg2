@@ -132,6 +132,7 @@ int egg_store_key_by_index(char *k,int ka,int p) {
  
 void egg_input_configure() {
   if (eggrt.umenu) return;
+  if (!eggrt.enable_incfg) return;
   eggrt.umenu=umenu_new(1);
 }
 

@@ -86,7 +86,8 @@ A few simple example projects can be found at [eggsamples](https://github.com/ak
 `As for the engine, there is some weirdness going on. Took forever to load and in mac firefox it kept freezing my browser. Took about 2 minutes to load half freezing and half responsive.`.
 Look into it. Web build is a 328 kB download, should take considerably less than forever. I suspect it's a Firefox-Wasm-ARM thing, asked reporter to confirm he's using ARM. ...confirmed: M4
 
-- [ ] Option at launch to disable input config.
+- [ ] eggrun: Should be able to `--help` at the command line, but it only complains "ROM path required".
+- [x] Option at launch to disable input config.
 - [ ] Web synth: Can we use a BufferSourceNode and eliminate the worker? I'd accept some risk of underflow in exchange for no workers.
 - [ ] Set `EGG_BTN_CD` on detected devices, I guess we're missing that today. Bellacopia wants to depend on it.
 - [ ] Builder: A token "0x" in a cmdlist resource produced this not-so-helpful error: `Expected 2 bytes payload, found 1. (opcode 0x21)`. Should have failed more explicitly at tokenization.

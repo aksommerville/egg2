@@ -34,6 +34,8 @@ extern struct eggrt {
   char *audio_device;
   char *input_driver;
   char *store_req;
+  int enable_menu;
+  int enable_incfg;
   struct param {
     const char *k,*v;
     int kc,vc;

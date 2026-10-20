@@ -188,13 +188,15 @@ struct umenu *umenu_new(int incfg_only) {
     widget->nt=UMENU_ACTIONID_SOUND;
     widget->nb=UMENU_ACTIONID_RESUME;
   }
-  if (widget=umenu_widget_new(umenu,UMENU_ACTIONID_INPUT)) {
-    widget->w=umenu->tilesize;
-    widget->y=(3*fullh)/4;
-    widget->nt=UMENU_ACTIONID_LANG;
-    widget->nb=UMENU_ACTIONID_MUSIC;
-    widget->nl=UMENU_ACTIONID_QUIT;
-    widget->nr=UMENU_ACTIONID_RESUME;
+  if (eggrt.enable_incfg) {
+    if (widget=umenu_widget_new(umenu,UMENU_ACTIONID_INPUT)) {
+      widget->w=umenu->tilesize;
+      widget->y=(3*fullh)/4;
+      widget->nt=UMENU_ACTIONID_LANG;
+      widget->nb=UMENU_ACTIONID_MUSIC;
+      widget->nl=UMENU_ACTIONID_QUIT;
+      widget->nr=UMENU_ACTIONID_RESUME;
+    }
   }
   umenu->widgetp=umenu->widgetc;
   if (widget=umenu_widget_new(umenu,UMENU_ACTIONID_RESUME)) {

@@ -22,6 +22,8 @@ void eggrt_print_help(const char *topic,int topicc) {
     "  --audio-device=NAME        Depends on driver.\n"
     "  --input=DRIVER             Select driver manually (see below).\n"
     "  --store=default|none|PATH  Disable saving, or save to specific file.\n"
+    "  --enable-menu=0|1          [1] If zero, universal menu is unreachable. If one, the game decides.\n"
+    "  --enable-incfg=0|1         [1] If zero, interactive input config will not be available.\n"
     "\n"
   );
   int i;
@@ -108,6 +110,8 @@ static int eggrt_arg_kv(const char *k,int kc,const char *v,int vc) {
   STROPT(audio_device,"audio-device")
   STROPT(input_driver,"input")
   STROPT(store_req,"store-req")
+  INTOPT(enable_menu,"enable-menu")
+  INTOPT(enable_incfg,"enable-incfg")
   #undef STROPT
   #undef INTOPT
   
@@ -145,6 +149,10 @@ int eggrt_configure(int argc,char **argv) {
 
   eggrt.exename="egg";
   if ((argc>=1)&&argv&&argv[0]&&argv[0][0]) eggrt.exename=argv[0];
+  
+  // Nonzero initial values.
+  eggrt.enable_menu=1;
+  eggrt.enable_incfg=1;
   
   int argi=1,err;
   while (argi<argc) {
