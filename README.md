@@ -132,7 +132,11 @@ Look into it. Web build is a 328 kB download, should take considerably less than
 - [ ] Review all "TODO" in source, there's a ton of them.
 - [ ] font: Inappropriate line breaking after a leading quote. (bellacopia: "Trace a figure-eight around the \"8\" statues.", it broke between quote and 8).
 - [ ] Input.shouldUseTouchInput. Checking maxTouchPoints is not the whole answer because of fucking laptops with touch screens.
+- - Possible easy fix: Don't show the touch controls until the first touch event.
 - [ ] Would it be as simple as I think, to add a colorblind testing mode? I'm picturing a fragment shader just at the final transfer. Enable via command line or something.
+- [ ] Editor: Need a quick way to find resources by partial name. Try finding a sprite of known name but unknown id in Bellacopia, it's a challenge.
+- - Would it work to have a global Ctl-P to produce a transient modal where you type and matches across all resource types are proposed?
+- [ ] Map Editor: Click on sprite badge with the Door tool selected, and it opens the sprite editor.
 
 - [ ] eggsamples: Bring back "Hard Boiled" from a couple Eggs ago. Nice game, and now that we have mouse support, we can do it for real.
 - - egg-202408 is so different from v2, I think a full rewrite would be easier. It's not complicated. The irreplaceable bit is the graphics.
